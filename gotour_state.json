@@ -1,6 +1,8 @@
 {
   "fired": {},
-  "news_seen": [],
+  "news_seen": [
+    "A refreshed ticketing experience is here\u2014just in time for Pok\u00e9mon GO Tour: Alola! | https://pokemongo.com/news/live-events-ticketing-improvements-2026"
+  ],
   "fail_counts": {
     "official_la": 0,
     "official_tickets": 0,
@@ -8,5 +10,7 @@
     "leekduck": 0
   },
   "news_baselined": true,
-  "last_heartbeat": 1796148027.1389797
+  "last_heartbeat": 1796148027.1389797,
+  "repeat_left": 6,
+  "repeat_msg": "New Pokemon GO news post: A refreshed ticketing experience is here\u2014just in time for Pok\u00e9mon GO Tour: Alola!\nhttps://pokemongo.com/news/live-events-ticketing-improvements-2026"
 }
