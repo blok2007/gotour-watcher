@@ -1,6 +1,8 @@
 {
   "fired": {
-    "leekduck": "2026-12-02T23:50:20.255359"
+    "leekduck": "2026-12-02T23:50:20.255359",
+    "official_la": "2026-12-03T00:00:24.814791",
+    "official_tickets": "2026-12-03T00:00:25.321052"
   },
   "news_seen": [
     "A refreshed ticketing experience is here\u2014just in time for Pok\u00e9mon GO Tour: Alola! | https://pokemongo.com/news/live-events-ticketing-improvements-2026"
@@ -8,11 +10,11 @@
   "fail_counts": {
     "official_la": 0,
     "official_tickets": 0,
-    "official_gotour_hub": 0,
+    "official_gotour_hub": 1,
     "leekduck": 0
   },
   "news_baselined": true,
   "last_heartbeat": 1796234715.7635493,
-  "repeat_left": 5,
-  "repeat_msg": "Leek Duck event page updated with ticket info\nhttps://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+  "repeat_left": 6,
+  "repeat_msg": "Official LA GO Tour page now mentions Alola and shows ticket purchase language\nhttps://pokemongo.com/gotour/losangeles\nOfficial LA *tickets* page switched to Alola\nhttps://pokemongo.com/gotour/losangeles/tickets"
 }
