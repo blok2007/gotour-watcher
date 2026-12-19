@@ -6,7 +6,8 @@
     "official_gotour_hub": "2026-12-03T00:05:17.089927"
   },
   "news_seen": [
-    "A refreshed ticketing experience is here\u2014just in time for Pok\u00e9mon GO Tour: Alola! | https://pokemongo.com/news/live-events-ticketing-improvements-2026"
+    "A refreshed ticketing experience is here\u2014just in time for Pok\u00e9mon GO Tour: Alola! | https://pokemongo.com/news/live-events-ticketing-improvements-2026",
+    "Type: Null and Silvally arrive in Pok\u00e9mon GO during Pok\u00e9mon GO Tour: Alola! | https://pokemongo.com/news/type-null-and-silvally"
   ],
   "fail_counts": {
     "official_la": 0,
@@ -16,6 +17,6 @@
   },
   "news_baselined": true,
   "last_heartbeat": 1797618919.858903,
-  "repeat_left": 0,
-  "repeat_msg": "GO Tour hub page mentions Alola + Los Angeles + tickets\nhttps://pokemongo.com/gotour"
+  "repeat_left": 6,
+  "repeat_msg": "New Pokemon GO news post: Type: Null and Silvally arrive in Pok\u00e9mon GO during Pok\u00e9mon GO Tour: Alola!\nhttps://pokemongo.com/news/type-null-and-silvally"
 }
